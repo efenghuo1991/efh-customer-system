@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@dcloudio/uni-ui": "^1.5.7",
+    "axios": "^1.8.3",
+    "china-area-data": "^5.0.1"
+  }
+}

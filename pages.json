@@ -1,0 +1,249 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "商家中心",
+				"navigationBarBackgroundColor": "#FFFFFF",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/webview/webview",
+			"style": {
+				"navigationBarTitleText": "",
+				"navigationBarBackgroundColor": "#FFFFFF",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/user/index",
+			"style": {
+				"navigationBarTitleText": "个人中心"
+			}
+		},
+		{
+			"path": "pages/user/membership",
+			"style": {
+				"navigationBarTitleText": "会员认证"
+			}
+		},
+		{
+			"path": "pages/account/login",
+			"style": {
+				"navigationBarTitleText": "登录"
+			}
+		},
+		{
+			"path": "pages/account/register",
+			"style": {
+				"navigationBarTitleText": "注册"
+			}
+		}
+	],
+	"subPackages": [
+		{
+			"root": "pages/promo",
+			"pages": [
+				{
+					"path": "index",
+					"style": {
+						"navigationBarTitleText": "我的推广"
+					}
+				}
+			]
+		},
+		{
+			"root": "pages/member",
+			"pages": [
+				{
+					"path": "card",
+					"style": {
+						"navigationBarTitleText": "会员办卡"
+					}
+				},
+				{
+					"path": "card-operation",
+					"style": {
+						"navigationBarTitleText": "会员操作"
+					}
+				},
+				{
+					"path": "list",
+					"style": {
+						"navigationBarTitleText": "会员列表"
+					}
+				},
+				{
+					"path": "detail",
+					"style": {
+						"navigationBarTitleText": "会员详情"
+					}
+				},
+				{
+					"path": "card-detail",
+					"style": {
+						"navigationBarTitleText": "卡片明细"
+					}
+				}
+			]
+		},
+		{
+			"root": "pages/store",
+			"pages": [
+				{
+					"path": "manage",
+					"style": {
+						"navigationBarTitleText": "门店管理"
+					}
+				},
+				{
+					"path": "detail",
+					"style": {
+						"navigationBarTitleText": "门店详情"
+					}
+				},
+				{
+					"path": "edit",
+					"style": {
+						"navigationBarTitleText": "编辑门店"
+					}
+				},
+				{
+					"path": "card-manage",
+					"style": {
+						"navigationBarTitleText": "套餐管理"
+					}
+				},
+				{
+					"path": "card-edit",
+					"style": {
+						"navigationBarTitleText": "编辑套餐"
+					}
+				},
+				{
+					"path": "records",
+					"style": {
+						"navigationBarTitleText": "门店收支记录"
+					}
+				}
+			]
+		},
+		{
+			"root": "pages/staff",
+			"pages": [
+				{
+					"path": "list",
+					"style": {
+						"navigationBarTitleText": "员工管理"
+					}
+				},
+				{
+					"path": "edit",
+					"style": {
+						"navigationBarTitleText": "编辑员工"
+					}
+				},
+				{
+					"path": "join",
+					"style": {
+						"navigationBarTitleText": "加入门店"
+					}
+				}
+			]
+		},
+		{
+			"root": "pages/payment",
+			"pages": [
+				{
+					"path": "qrcode",
+					"style": {
+						"navigationBarTitleText": "收款码"
+					}
+				},
+				{
+					"path": "record",
+					"style": {
+						"navigationBarTitleText": "收支记录"
+					}
+				}
+			]
+		},
+		{
+			"root": "pages/settings",
+			"pages": [
+				{
+					"path": "index",
+					"style": {
+						"navigationBarTitleText": "设置"
+					}
+				},
+				{
+					"path": "privacy",
+					"style": {
+						"navigationBarTitleText": "隐私设置"
+					}
+				},
+				{
+					"path": "privacy-policy",
+					"style": {
+						"navigationBarTitleText": "隐私政策"
+					}
+				},
+				{
+					"path": "user-agreement",
+					"style": {
+						"navigationBarTitleText": "用户协议"
+					}
+				},
+				{
+					"path": "notification",
+					"style": {
+						"navigationBarTitleText": "通知设置"
+					}
+				}
+			]
+		}
+	],
+	"globalStyle": {
+		"usingComponents": {
+			"cell": "plugin://materialPlugin/cell"
+		},
+		"navigationBarTitleText": "商家中心",
+		"navigationBarBackgroundColor": "#FFFFFF",
+		"navigationBarTextStyle": "black"
+	},
+	"tabBar": {
+		"color": "#999999",
+		"selectedColor": "$theme-color",
+		"backgroundColor": "#FFFFFF",
+		"borderStyle": "black",
+		"height": "50px",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"text": "首页",
+				"iconPath": "./static/tabbar/home.png",
+				"selectedIconPath": "./static/tabbar/home-active.png"
+			},
+			{
+				"pagePath": "pages/user/index",
+				"text": "我的",
+				"iconPath": "./static/tabbar/user.png",
+				"selectedIconPath": "./static/tabbar/user-active.png"
+			}
+		]
+	},
+	"uniIdRouter": {},
+	"plugins": {
+		"materialPlugin": {
+			"version": "1.0.12",
+			"provider": "wx4d2deeab3aed6e5a"
+		}
+	},
+	"permission": {
+		"scope.userLocation": {
+			"desc": "你的位置信息将用于小程序位置接口的效果展示"
+		}
+	}
+}
